@@ -96,6 +96,15 @@ dotnet build ./DMDWithFriends.csproj "-p:DMDPath=C:/Program Files (x86)/Steam/st
 
 This also installs the mod into the game's `BepInEx/plugins/DMDWithFriends` folder.
 
+## Support
+
+The mod is free. If you enjoy it, you can support development on
+[Patreon](https://www.patreon.com/cw/syncstudios).
+
+## License
+
+Copyright (c) 2026 SyncStudios. Released under the [MIT License](LICENSE).
+
 ---
 
 An unofficial fan project by SyncStudios, not affiliated with the developers of Death Must Die.
